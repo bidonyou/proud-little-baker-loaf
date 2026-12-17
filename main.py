@@ -392,7 +392,7 @@ def draw():
         c.ellipse(sx, sy, sr * 1.5, sr * 0.62, WHITE, 120)
         c.ellipse(sx + 8, sy - 12, sr, sr * 0.5, WHITE, 90)
     for sx, sy, sr in ((226, 140, 26), (848, 168, 30), (872, 428, 20),
-                       (188, 330, 18), (776, 74, 18)):
+                       (188, 330, 18), (776, 74, 18), (150, 470, 14)):
         c.sparkle(sx, sy, sr, (255, 205, 92))
         c.sparkle(sx, sy, sr * 0.45, WHITE)
 
